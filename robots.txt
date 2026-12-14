@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creativevip97-spec.github.io/creative-vip-marketing-website/sitemap.xml
